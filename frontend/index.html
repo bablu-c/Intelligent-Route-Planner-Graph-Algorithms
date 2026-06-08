@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intelligent Route Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Intelligent Route Planner</h1>
+
+        <label>Source</label>
+        <input type="text" id="source" value="N0_0">
+
+        <label>Destination</label>
+        <input type="text" id="destination" value="N4_4">
+
+        <label>Objective</label>
+        <select id="objective">
+            <option value="distance">Distance</option>
+            <option value="time">Time</option>
+            <option value="smart">Smart</option>
+        </select>
+
+        <button onclick="findRoute()">
+            Find Route
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
